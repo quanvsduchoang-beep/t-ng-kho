@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP MEN CLOTHING</title>
+  <link rel="stylesheet" href="cc.css">
+</head>
+<body>
+
+<header>
+
+  <div class="logo">
+    SHOP MEN CLOTHING
+  </div>
+
+  <nav>
+
+    <button onclick="showAllProducts()">
+      Trang Chủ
+    </button>
+
+    <button onclick="showCategory('ao')">
+      Áo Nam
+    </button>
+
+    <button onclick="showCategory('quan')">
+      Quần Nam
+    </button>
+
+    <button onclick="showCategory('phukien')">
+      Phụ Kiện
+    </button>
+
+  </nav>
+
+  <div class="wallet">
+    💰 <span id="money">10000000</span>đ
+  </div>
+
+  <div class="cart-btn" onclick="openCart()">
+    🛒 <span id="cartCount">0</span>
+  </div>
+
+</header>
+
+<section class="banner">
+
+  <h1>SHOP MEN CLOTHING</h1>
+
+  <p>THỜI TRANG NAM CAO CẤP</p>
+
+</section>
+
+<section class="products" id="products"></section>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">×</span>
+
+    <img id="modalImage">
+
+    <h2 id="modalName"></h2>
+
+    <h3 id="modalPrice"></h3>
+
+    <h4>Chọn Size</h4>
+
+    <div class="sizes">
+
+      <button class="size-btn"
+      onclick="selectSize(this,'S')">S</button>
+
+      <button class="size-btn"
+      onclick="selectSize(this,'M')">M</button>
+
+      <button class="size-btn"
+      onclick="selectSize(this,'L')">L</button>
+
+      <button class="size-btn"
+      onclick="selectSize(this,'XL')">XL</button>
+
+    </div>
+
+    <h4>Chọn Màu</h4>
+
+    <div class="colors">
+
+      <div class="color white"
+      onclick="selectColor(this,'Trắng')"></div>
+
+      <div class="color red"
+      onclick="selectColor(this,'Đỏ')"></div>
+
+      <div class="color purple"
+      onclick="selectColor(this,'Tím')"></div>
+
+      <div class="color blue"
+      onclick="selectColor(this,'Xanh')"></div>
+
+      <div class="color black"
+      onclick="selectColor(this,'Đen')"></div>
+
+      <div class="color yellow"
+      onclick="selectColor(this,'Vàng')"></div>
+
+      <div class="color green"
+      onclick="selectColor(this,'Xanh Lá')"></div>
+
+    </div>
+
+    <h4>Số lượng</h4>
+
+    <input type="number"
+    id="quantity"
+    value="1"
+    min="1"
+    max="10000">
+
+    <button class="buy-btn"
+    onclick="addToCart()">
+
+      Thêm vào giỏ hàng
+
+    </button>
+
+  </div>
+
+</div>
+
+<!-- CART -->
+
+<div class="cart" id="cart">
+
+  <div class="cart-header">
+
+    <h2>Giỏ Hàng</h2>
+
+    <span onclick="closeCart()">×</span>
+
+  </div>
+
+  <div id="cartItems"></div>
+
+  <div class="cart-footer">
+
+    <h3 id="totalPrice">
+      Tổng: 0đ
+    </h3>
+
+    <button onclick="checkout()">
+      Thanh Toán
+    </button>
+
+    <p id="message"></p>
+
+  </div>
+
+</div>
+
+<script src="zz.js"></script>
+
+</body>
+</html>
